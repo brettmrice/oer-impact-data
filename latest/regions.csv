@@ -1,1 +1,8 @@
 scope,label,users
+country,United States,5
+country,Germany,1
+country,India,1
+country,Other,1
+us_state,California,2
+us_state,Georgia,2
+us_state,Minnesota,1
