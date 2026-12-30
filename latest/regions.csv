@@ -1,15 +1,16 @@
 scope,label,users
-country,United States,29
+country,United States,33
+country,Germany,2
 country,Egypt,1
 country,France,1
-country,Germany,1
 country,India,1
 country,Other,1
 us_state,Iowa,13
-us_state,Kentucky,4
-us_state,Georgia,3
+us_state,Kentucky,6
+us_state,Georgia,5
 us_state,California,2
 us_state,Missouri,2
+us_state,Virginia,2
 us_state,Florida,1
 us_state,Illinois,1
 us_state,Maine,1
