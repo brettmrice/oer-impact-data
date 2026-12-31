@@ -1,0 +1,1346 @@
+{
+  "generatedAt": "2026-12-31T14:31:18.664Z",
+  "minCellThreshold": 1,
+  "ranges": {
+    "7d": {
+      "visitors": 41,
+      "pageViews": 319,
+      "sessions": 67
+    },
+    "30d": {
+      "visitors": 41,
+      "pageViews": 319,
+      "sessions": 67
+    },
+    "90d": {
+      "visitors": 41,
+      "pageViews": 319,
+      "sessions": 67
+    },
+    "allTime": {
+      "visitors": 41,
+      "pageViews": 319,
+      "sessions": 67
+    }
+  },
+  "daily": [
+    {
+      "date": "2026-12-25",
+      "visitors": 2,
+      "pageViews": 10,
+      "sessions": 3,
+      "portals": {
+        "landing": 2,
+        "educator": 1,
+        "learner": 1,
+        "other": 0
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "visitors": 5,
+      "pageViews": 96,
+      "sessions": 9,
+      "portals": {
+        "landing": 4,
+        "educator": 2,
+        "learner": 3,
+        "other": 0
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "visitors": 6,
+      "pageViews": 32,
+      "sessions": 10,
+      "portals": {
+        "landing": 1,
+        "educator": 1,
+        "learner": 5,
+        "other": 0
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "visitors": 24,
+      "pageViews": 145,
+      "sessions": 32,
+      "portals": {
+        "landing": 12,
+        "educator": 9,
+        "learner": 13,
+        "other": 0
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "visitors": 9,
+      "pageViews": 31,
+      "sessions": 11,
+      "portals": {
+        "landing": 3,
+        "educator": 1,
+        "learner": 7,
+        "other": 0
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "visitors": 2,
+      "pageViews": 5,
+      "sessions": 2,
+      "portals": {
+        "landing": 0,
+        "educator": 0,
+        "learner": 2,
+        "other": 0
+      }
+    }
+  ],
+  "portals": {
+    "7d": {
+      "landing": 21,
+      "educator": 12,
+      "learner": 24,
+      "other": 0
+    },
+    "30d": {
+      "landing": 21,
+      "educator": 12,
+      "learner": 24,
+      "other": 0
+    },
+    "90d": {
+      "landing": 21,
+      "educator": 12,
+      "learner": 24,
+      "other": 0
+    },
+    "allTime": {
+      "landing": 21,
+      "educator": 12,
+      "learner": 24,
+      "other": 0
+    }
+  },
+  "portalPageViews": {
+    "7d": {
+      "landing": 51,
+      "educator": 33,
+      "learner": 235,
+      "other": 0
+    },
+    "30d": {
+      "landing": 51,
+      "educator": 33,
+      "learner": 235,
+      "other": 0
+    },
+    "90d": {
+      "landing": 51,
+      "educator": 33,
+      "learner": 235,
+      "other": 0
+    },
+    "allTime": {
+      "landing": 51,
+      "educator": 33,
+      "learner": 235,
+      "other": 0
+    }
+  },
+  "visitorOrigin": {
+    "7d": {
+      "channels": [
+        {
+          "label": "Direct",
+          "users": 26,
+          "sessions": 27
+        },
+        {
+          "label": "Referral",
+          "users": 16,
+          "sessions": 40
+        },
+        {
+          "label": "Unassigned",
+          "users": 1,
+          "sessions": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Direct",
+          "users": 26,
+          "sessions": 27
+        },
+        {
+          "label": "prep.mlsascp.com",
+          "users": 14,
+          "sessions": 33
+        },
+        {
+          "label": "Unknown",
+          "users": 1,
+          "sessions": 1
+        }
+      ],
+      "suppressedSourceBuckets": 0
+    },
+    "30d": {
+      "channels": [
+        {
+          "label": "Direct",
+          "users": 26,
+          "sessions": 27
+        },
+        {
+          "label": "Referral",
+          "users": 16,
+          "sessions": 40
+        },
+        {
+          "label": "Unassigned",
+          "users": 1,
+          "sessions": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Direct",
+          "users": 26,
+          "sessions": 27
+        },
+        {
+          "label": "prep.mlsascp.com",
+          "users": 14,
+          "sessions": 33
+        },
+        {
+          "label": "Unknown",
+          "users": 1,
+          "sessions": 1
+        }
+      ],
+      "suppressedSourceBuckets": 0
+    },
+    "90d": {
+      "channels": [
+        {
+          "label": "Direct",
+          "users": 26,
+          "sessions": 27
+        },
+        {
+          "label": "Referral",
+          "users": 16,
+          "sessions": 40
+        },
+        {
+          "label": "Unassigned",
+          "users": 1,
+          "sessions": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Direct",
+          "users": 26,
+          "sessions": 27
+        },
+        {
+          "label": "prep.mlsascp.com",
+          "users": 14,
+          "sessions": 33
+        },
+        {
+          "label": "Unknown",
+          "users": 1,
+          "sessions": 1
+        }
+      ],
+      "suppressedSourceBuckets": 0
+    },
+    "allTime": {
+      "channels": [
+        {
+          "label": "Direct",
+          "users": 26,
+          "sessions": 27
+        },
+        {
+          "label": "Referral",
+          "users": 16,
+          "sessions": 40
+        },
+        {
+          "label": "Unassigned",
+          "users": 1,
+          "sessions": 1
+        }
+      ],
+      "sources": [
+        {
+          "label": "Direct",
+          "users": 26,
+          "sessions": 27
+        },
+        {
+          "label": "prep.mlsascp.com",
+          "users": 14,
+          "sessions": 33
+        },
+        {
+          "label": "Unknown",
+          "users": 1,
+          "sessions": 1
+        }
+      ],
+      "suppressedSourceBuckets": 0
+    }
+  },
+  "countries": [
+    {
+      "label": "United States",
+      "users": 34
+    },
+    {
+      "label": "Germany",
+      "users": 2
+    },
+    {
+      "label": "Egypt",
+      "users": 1
+    },
+    {
+      "label": "France",
+      "users": 1
+    },
+    {
+      "label": "Ghana",
+      "users": 1
+    },
+    {
+      "label": "India",
+      "users": 1
+    },
+    {
+      "label": "Other",
+      "users": 1
+    }
+  ],
+  "countriesByRange": {
+    "7d": [
+      {
+        "label": "United States",
+        "users": 34
+      },
+      {
+        "label": "Germany",
+        "users": 2
+      },
+      {
+        "label": "Egypt",
+        "users": 1
+      },
+      {
+        "label": "France",
+        "users": 1
+      },
+      {
+        "label": "Ghana",
+        "users": 1
+      },
+      {
+        "label": "India",
+        "users": 1
+      },
+      {
+        "label": "Other",
+        "users": 1
+      }
+    ],
+    "30d": [
+      {
+        "label": "United States",
+        "users": 34
+      },
+      {
+        "label": "Germany",
+        "users": 2
+      },
+      {
+        "label": "Egypt",
+        "users": 1
+      },
+      {
+        "label": "France",
+        "users": 1
+      },
+      {
+        "label": "Ghana",
+        "users": 1
+      },
+      {
+        "label": "India",
+        "users": 1
+      },
+      {
+        "label": "Other",
+        "users": 1
+      }
+    ],
+    "90d": [
+      {
+        "label": "United States",
+        "users": 34
+      },
+      {
+        "label": "Germany",
+        "users": 2
+      },
+      {
+        "label": "Egypt",
+        "users": 1
+      },
+      {
+        "label": "France",
+        "users": 1
+      },
+      {
+        "label": "Ghana",
+        "users": 1
+      },
+      {
+        "label": "India",
+        "users": 1
+      },
+      {
+        "label": "Other",
+        "users": 1
+      }
+    ],
+    "allTime": [
+      {
+        "label": "United States",
+        "users": 34
+      },
+      {
+        "label": "Germany",
+        "users": 2
+      },
+      {
+        "label": "Egypt",
+        "users": 1
+      },
+      {
+        "label": "France",
+        "users": 1
+      },
+      {
+        "label": "Ghana",
+        "users": 1
+      },
+      {
+        "label": "India",
+        "users": 1
+      },
+      {
+        "label": "Other",
+        "users": 1
+      }
+    ]
+  },
+  "suppressedCountryBuckets": 1,
+  "suppressedCountryBucketsByRange": {
+    "7d": 1,
+    "30d": 1,
+    "90d": 1,
+    "allTime": 1
+  },
+  "usStates": [
+    {
+      "label": "Iowa",
+      "users": 13
+    },
+    {
+      "label": "Kentucky",
+      "users": 7
+    },
+    {
+      "label": "Georgia",
+      "users": 5
+    },
+    {
+      "label": "California",
+      "users": 2
+    },
+    {
+      "label": "Missouri",
+      "users": 2
+    },
+    {
+      "label": "Virginia",
+      "users": 2
+    },
+    {
+      "label": "Florida",
+      "users": 1
+    },
+    {
+      "label": "Illinois",
+      "users": 1
+    },
+    {
+      "label": "Maine",
+      "users": 1
+    },
+    {
+      "label": "Minnesota",
+      "users": 1
+    },
+    {
+      "label": "Tennessee",
+      "users": 1
+    },
+    {
+      "label": "Vermont",
+      "users": 1
+    },
+    {
+      "label": "Other",
+      "users": 1
+    }
+  ],
+  "usStatesByRange": {
+    "7d": [
+      {
+        "label": "Iowa",
+        "users": 13
+      },
+      {
+        "label": "Kentucky",
+        "users": 7
+      },
+      {
+        "label": "Georgia",
+        "users": 5
+      },
+      {
+        "label": "California",
+        "users": 2
+      },
+      {
+        "label": "Missouri",
+        "users": 2
+      },
+      {
+        "label": "Virginia",
+        "users": 2
+      },
+      {
+        "label": "Florida",
+        "users": 1
+      },
+      {
+        "label": "Illinois",
+        "users": 1
+      },
+      {
+        "label": "Maine",
+        "users": 1
+      },
+      {
+        "label": "Minnesota",
+        "users": 1
+      },
+      {
+        "label": "Tennessee",
+        "users": 1
+      },
+      {
+        "label": "Vermont",
+        "users": 1
+      },
+      {
+        "label": "Other",
+        "users": 1
+      }
+    ],
+    "30d": [
+      {
+        "label": "Iowa",
+        "users": 13
+      },
+      {
+        "label": "Kentucky",
+        "users": 7
+      },
+      {
+        "label": "Georgia",
+        "users": 5
+      },
+      {
+        "label": "California",
+        "users": 2
+      },
+      {
+        "label": "Missouri",
+        "users": 2
+      },
+      {
+        "label": "Virginia",
+        "users": 2
+      },
+      {
+        "label": "Florida",
+        "users": 1
+      },
+      {
+        "label": "Illinois",
+        "users": 1
+      },
+      {
+        "label": "Maine",
+        "users": 1
+      },
+      {
+        "label": "Minnesota",
+        "users": 1
+      },
+      {
+        "label": "Tennessee",
+        "users": 1
+      },
+      {
+        "label": "Vermont",
+        "users": 1
+      },
+      {
+        "label": "Other",
+        "users": 1
+      }
+    ],
+    "90d": [
+      {
+        "label": "Iowa",
+        "users": 13
+      },
+      {
+        "label": "Kentucky",
+        "users": 7
+      },
+      {
+        "label": "Georgia",
+        "users": 5
+      },
+      {
+        "label": "California",
+        "users": 2
+      },
+      {
+        "label": "Missouri",
+        "users": 2
+      },
+      {
+        "label": "Virginia",
+        "users": 2
+      },
+      {
+        "label": "Florida",
+        "users": 1
+      },
+      {
+        "label": "Illinois",
+        "users": 1
+      },
+      {
+        "label": "Maine",
+        "users": 1
+      },
+      {
+        "label": "Minnesota",
+        "users": 1
+      },
+      {
+        "label": "Tennessee",
+        "users": 1
+      },
+      {
+        "label": "Vermont",
+        "users": 1
+      },
+      {
+        "label": "Other",
+        "users": 1
+      }
+    ],
+    "allTime": [
+      {
+        "label": "Iowa",
+        "users": 13
+      },
+      {
+        "label": "Kentucky",
+        "users": 7
+      },
+      {
+        "label": "Georgia",
+        "users": 5
+      },
+      {
+        "label": "California",
+        "users": 2
+      },
+      {
+        "label": "Missouri",
+        "users": 2
+      },
+      {
+        "label": "Virginia",
+        "users": 2
+      },
+      {
+        "label": "Florida",
+        "users": 1
+      },
+      {
+        "label": "Illinois",
+        "users": 1
+      },
+      {
+        "label": "Maine",
+        "users": 1
+      },
+      {
+        "label": "Minnesota",
+        "users": 1
+      },
+      {
+        "label": "Tennessee",
+        "users": 1
+      },
+      {
+        "label": "Vermont",
+        "users": 1
+      },
+      {
+        "label": "Other",
+        "users": 1
+      }
+    ]
+  },
+  "suppressedUsStateBuckets": 1,
+  "suppressedUsStateBucketsByRange": {
+    "7d": 1,
+    "30d": 1,
+    "90d": 1,
+    "allTime": 1
+  },
+  "topPages": [
+    {
+      "host": "learners.mlsascp.prof",
+      "path": "/",
+      "pageViews": 93,
+      "users": 24
+    },
+    {
+      "host": "learners.mlsascp.prof",
+      "path": "/learner/assessments",
+      "pageViews": 69,
+      "users": 24
+    },
+    {
+      "host": "mlsascp.prof",
+      "path": "/",
+      "pageViews": 51,
+      "users": 21
+    },
+    {
+      "host": "learners.mlsascp.prof",
+      "path": "/learner/adaptive",
+      "pageViews": 40,
+      "users": 13
+    },
+    {
+      "host": "educators.mlsascp.prof",
+      "path": "/",
+      "pageViews": 17,
+      "users": 12
+    },
+    {
+      "host": "educators.mlsascp.prof",
+      "path": "/educator/explore",
+      "pageViews": 16,
+      "users": 12
+    },
+    {
+      "host": "learners.mlsascp.prof",
+      "path": "/learner/courses",
+      "pageViews": 11,
+      "users": 2
+    },
+    {
+      "host": "learners.mlsascp.prof",
+      "path": "/learner/history",
+      "pageViews": 11,
+      "users": 2
+    },
+    {
+      "host": "learners.mlsascp.prof",
+      "path": "/learner/stats",
+      "pageViews": 11,
+      "users": 1
+    }
+  ],
+  "topPagesByRange": {
+    "7d": [
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/",
+        "pageViews": 93,
+        "users": 24
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/assessments",
+        "pageViews": 69,
+        "users": 24
+      },
+      {
+        "host": "mlsascp.prof",
+        "path": "/",
+        "pageViews": 51,
+        "users": 21
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/adaptive",
+        "pageViews": 40,
+        "users": 13
+      },
+      {
+        "host": "educators.mlsascp.prof",
+        "path": "/",
+        "pageViews": 17,
+        "users": 12
+      },
+      {
+        "host": "educators.mlsascp.prof",
+        "path": "/educator/explore",
+        "pageViews": 16,
+        "users": 12
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/courses",
+        "pageViews": 11,
+        "users": 2
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/history",
+        "pageViews": 11,
+        "users": 2
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/stats",
+        "pageViews": 11,
+        "users": 1
+      }
+    ],
+    "30d": [
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/",
+        "pageViews": 93,
+        "users": 24
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/assessments",
+        "pageViews": 69,
+        "users": 24
+      },
+      {
+        "host": "mlsascp.prof",
+        "path": "/",
+        "pageViews": 51,
+        "users": 21
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/adaptive",
+        "pageViews": 40,
+        "users": 13
+      },
+      {
+        "host": "educators.mlsascp.prof",
+        "path": "/",
+        "pageViews": 17,
+        "users": 12
+      },
+      {
+        "host": "educators.mlsascp.prof",
+        "path": "/educator/explore",
+        "pageViews": 16,
+        "users": 12
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/courses",
+        "pageViews": 11,
+        "users": 2
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/history",
+        "pageViews": 11,
+        "users": 2
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/stats",
+        "pageViews": 11,
+        "users": 1
+      }
+    ],
+    "90d": [
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/",
+        "pageViews": 93,
+        "users": 24
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/assessments",
+        "pageViews": 69,
+        "users": 24
+      },
+      {
+        "host": "mlsascp.prof",
+        "path": "/",
+        "pageViews": 51,
+        "users": 21
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/adaptive",
+        "pageViews": 40,
+        "users": 13
+      },
+      {
+        "host": "educators.mlsascp.prof",
+        "path": "/",
+        "pageViews": 17,
+        "users": 12
+      },
+      {
+        "host": "educators.mlsascp.prof",
+        "path": "/educator/explore",
+        "pageViews": 16,
+        "users": 12
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/courses",
+        "pageViews": 11,
+        "users": 2
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/history",
+        "pageViews": 11,
+        "users": 2
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/stats",
+        "pageViews": 11,
+        "users": 1
+      }
+    ],
+    "allTime": [
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/",
+        "pageViews": 93,
+        "users": 24
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/assessments",
+        "pageViews": 69,
+        "users": 24
+      },
+      {
+        "host": "mlsascp.prof",
+        "path": "/",
+        "pageViews": 51,
+        "users": 21
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/adaptive",
+        "pageViews": 40,
+        "users": 13
+      },
+      {
+        "host": "educators.mlsascp.prof",
+        "path": "/",
+        "pageViews": 17,
+        "users": 12
+      },
+      {
+        "host": "educators.mlsascp.prof",
+        "path": "/educator/explore",
+        "pageViews": 16,
+        "users": 12
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/courses",
+        "pageViews": 11,
+        "users": 2
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/history",
+        "pageViews": 11,
+        "users": 2
+      },
+      {
+        "host": "learners.mlsascp.prof",
+        "path": "/learner/stats",
+        "pageViews": 11,
+        "users": 1
+      }
+    ]
+  },
+  "events": [
+    {
+      "eventName": "adaptive_exam_start",
+      "count": 35,
+      "users": 13
+    },
+    {
+      "eventName": "adaptive_exam_complete",
+      "count": 19,
+      "users": 7
+    },
+    {
+      "eventName": "landing_portal_click",
+      "count": 10,
+      "users": 10
+    }
+  ],
+  "eventsByRange": {
+    "7d": [
+      {
+        "eventName": "adaptive_exam_start",
+        "count": 35,
+        "users": 13
+      },
+      {
+        "eventName": "adaptive_exam_complete",
+        "count": 19,
+        "users": 7
+      },
+      {
+        "eventName": "landing_portal_click",
+        "count": 10,
+        "users": 10
+      }
+    ],
+    "30d": [
+      {
+        "eventName": "adaptive_exam_start",
+        "count": 35,
+        "users": 13
+      },
+      {
+        "eventName": "adaptive_exam_complete",
+        "count": 19,
+        "users": 7
+      },
+      {
+        "eventName": "landing_portal_click",
+        "count": 10,
+        "users": 10
+      }
+    ],
+    "90d": [
+      {
+        "eventName": "adaptive_exam_start",
+        "count": 35,
+        "users": 13
+      },
+      {
+        "eventName": "adaptive_exam_complete",
+        "count": 19,
+        "users": 7
+      },
+      {
+        "eventName": "landing_portal_click",
+        "count": 10,
+        "users": 10
+      }
+    ],
+    "allTime": [
+      {
+        "eventName": "adaptive_exam_start",
+        "count": 35,
+        "users": 13
+      },
+      {
+        "eventName": "adaptive_exam_complete",
+        "count": 19,
+        "users": 7
+      },
+      {
+        "eventName": "landing_portal_click",
+        "count": 10,
+        "users": 10
+      }
+    ]
+  },
+  "practiceStats": {
+    "generatedAt": "2026-12-31T14:31:17.069Z",
+    "questionsAnswered": 95,
+    "questionsAnsweredRanges": {
+      "7d": 95,
+      "30d": 95,
+      "90d": 95,
+      "allTime": 95
+    },
+    "questionsPercentCorrect": 60,
+    "questionsPercentCorrectRanges": {
+      "7d": 60,
+      "30d": 60,
+      "90d": 60,
+      "allTime": 60
+    },
+    "disciplineStats": [
+      {
+        "disciplineCode": "CH",
+        "questionsAnswered": 33,
+        "percentCorrect": 55
+      },
+      {
+        "disciplineCode": "BB",
+        "questionsAnswered": 20,
+        "percentCorrect": 60
+      },
+      {
+        "disciplineCode": "LO",
+        "questionsAnswered": 14,
+        "percentCorrect": 71
+      },
+      {
+        "disciplineCode": "HE",
+        "questionsAnswered": 10,
+        "percentCorrect": 60
+      },
+      {
+        "disciplineCode": "MI",
+        "questionsAnswered": 10,
+        "percentCorrect": 70
+      },
+      {
+        "disciplineCode": "IM",
+        "questionsAnswered": 4,
+        "percentCorrect": 50
+      },
+      {
+        "disciplineCode": "BF",
+        "questionsAnswered": 2,
+        "percentCorrect": 50
+      },
+      {
+        "disciplineCode": "UA",
+        "questionsAnswered": 2,
+        "percentCorrect": 50
+      }
+    ],
+    "disciplineStatsByRange": {
+      "7d": [
+        {
+          "disciplineCode": "CH",
+          "questionsAnswered": 33,
+          "percentCorrect": 55
+        },
+        {
+          "disciplineCode": "BB",
+          "questionsAnswered": 20,
+          "percentCorrect": 60
+        },
+        {
+          "disciplineCode": "LO",
+          "questionsAnswered": 14,
+          "percentCorrect": 71
+        },
+        {
+          "disciplineCode": "HE",
+          "questionsAnswered": 10,
+          "percentCorrect": 60
+        },
+        {
+          "disciplineCode": "MI",
+          "questionsAnswered": 10,
+          "percentCorrect": 70
+        },
+        {
+          "disciplineCode": "IM",
+          "questionsAnswered": 4,
+          "percentCorrect": 50
+        },
+        {
+          "disciplineCode": "BF",
+          "questionsAnswered": 2,
+          "percentCorrect": 50
+        },
+        {
+          "disciplineCode": "UA",
+          "questionsAnswered": 2,
+          "percentCorrect": 50
+        }
+      ],
+      "30d": [
+        {
+          "disciplineCode": "CH",
+          "questionsAnswered": 33,
+          "percentCorrect": 55
+        },
+        {
+          "disciplineCode": "BB",
+          "questionsAnswered": 20,
+          "percentCorrect": 60
+        },
+        {
+          "disciplineCode": "LO",
+          "questionsAnswered": 14,
+          "percentCorrect": 71
+        },
+        {
+          "disciplineCode": "HE",
+          "questionsAnswered": 10,
+          "percentCorrect": 60
+        },
+        {
+          "disciplineCode": "MI",
+          "questionsAnswered": 10,
+          "percentCorrect": 70
+        },
+        {
+          "disciplineCode": "IM",
+          "questionsAnswered": 4,
+          "percentCorrect": 50
+        },
+        {
+          "disciplineCode": "BF",
+          "questionsAnswered": 2,
+          "percentCorrect": 50
+        },
+        {
+          "disciplineCode": "UA",
+          "questionsAnswered": 2,
+          "percentCorrect": 50
+        }
+      ],
+      "90d": [
+        {
+          "disciplineCode": "CH",
+          "questionsAnswered": 33,
+          "percentCorrect": 55
+        },
+        {
+          "disciplineCode": "BB",
+          "questionsAnswered": 20,
+          "percentCorrect": 60
+        },
+        {
+          "disciplineCode": "LO",
+          "questionsAnswered": 14,
+          "percentCorrect": 71
+        },
+        {
+          "disciplineCode": "HE",
+          "questionsAnswered": 10,
+          "percentCorrect": 60
+        },
+        {
+          "disciplineCode": "MI",
+          "questionsAnswered": 10,
+          "percentCorrect": 70
+        },
+        {
+          "disciplineCode": "IM",
+          "questionsAnswered": 4,
+          "percentCorrect": 50
+        },
+        {
+          "disciplineCode": "BF",
+          "questionsAnswered": 2,
+          "percentCorrect": 50
+        },
+        {
+          "disciplineCode": "UA",
+          "questionsAnswered": 2,
+          "percentCorrect": 50
+        }
+      ],
+      "allTime": [
+        {
+          "disciplineCode": "CH",
+          "questionsAnswered": 33,
+          "percentCorrect": 55
+        },
+        {
+          "disciplineCode": "BB",
+          "questionsAnswered": 20,
+          "percentCorrect": 60
+        },
+        {
+          "disciplineCode": "LO",
+          "questionsAnswered": 14,
+          "percentCorrect": 71
+        },
+        {
+          "disciplineCode": "HE",
+          "questionsAnswered": 10,
+          "percentCorrect": 60
+        },
+        {
+          "disciplineCode": "MI",
+          "questionsAnswered": 10,
+          "percentCorrect": 70
+        },
+        {
+          "disciplineCode": "IM",
+          "questionsAnswered": 4,
+          "percentCorrect": 50
+        },
+        {
+          "disciplineCode": "BF",
+          "questionsAnswered": 2,
+          "percentCorrect": 50
+        },
+        {
+          "disciplineCode": "UA",
+          "questionsAnswered": 2,
+          "percentCorrect": 50
+        }
+      ]
+    },
+    "distinctQuestionsPracticed": 0,
+    "completedExams": 5,
+    "examQuestionsCompleted": 95,
+    "activeCourses": 0,
+    "telemetryConfigured": true,
+    "quizExports": 0,
+    "telemetrySessions": 9,
+    "telemetryEvents": 106
+  }
+}

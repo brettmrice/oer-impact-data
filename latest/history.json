@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-30T13:31:17.296Z",
+  "generatedAt": "2026-12-31T14:31:18.664Z",
   "minCellThreshold": 1,
   "ranges": {
     "7d": {
-      "visitors": 39,
-      "pageViews": 314,
-      "sessions": 65
+      "visitors": 41,
+      "pageViews": 319,
+      "sessions": 67
     },
     "30d": {
-      "visitors": 39,
-      "pageViews": 314,
-      "sessions": 65
+      "visitors": 41,
+      "pageViews": 319,
+      "sessions": 67
     },
     "90d": {
-      "visitors": 39,
-      "pageViews": 314,
-      "sessions": 65
+      "visitors": 41,
+      "pageViews": 319,
+      "sessions": 67
     },
     "allTime": {
-      "visitors": 39,
-      "pageViews": 314,
-      "sessions": 65
+      "visitors": 41,
+      "pageViews": 319,
+      "sessions": 67
     }
   },
   "daily": [
@@ -83,31 +83,43 @@
         "learner": 7,
         "other": 0
       }
+    },
+    {
+      "date": "2026-12-30",
+      "visitors": 2,
+      "pageViews": 5,
+      "sessions": 2,
+      "portals": {
+        "landing": 0,
+        "educator": 0,
+        "learner": 2,
+        "other": 0
+      }
     }
   ],
   "portals": {
     "7d": {
       "landing": 21,
       "educator": 12,
-      "learner": 22,
+      "learner": 24,
       "other": 0
     },
     "30d": {
       "landing": 21,
       "educator": 12,
-      "learner": 22,
+      "learner": 24,
       "other": 0
     },
     "90d": {
       "landing": 21,
       "educator": 12,
-      "learner": 22,
+      "learner": 24,
       "other": 0
     },
     "allTime": {
       "landing": 21,
       "educator": 12,
-      "learner": 22,
+      "learner": 24,
       "other": 0
     }
   },
@@ -115,25 +127,25 @@
     "7d": {
       "landing": 51,
       "educator": 33,
-      "learner": 230,
+      "learner": 235,
       "other": 0
     },
     "30d": {
       "landing": 51,
       "educator": 33,
-      "learner": 230,
+      "learner": 235,
       "other": 0
     },
     "90d": {
       "landing": 51,
       "educator": 33,
-      "learner": 230,
+      "learner": 235,
       "other": 0
     },
     "allTime": {
       "landing": 51,
       "educator": 33,
-      "learner": 230,
+      "learner": 235,
       "other": 0
     }
   },
@@ -147,8 +159,13 @@
         },
         {
           "label": "Referral",
-          "users": 14,
-          "sessions": 38
+          "users": 16,
+          "sessions": 40
+        },
+        {
+          "label": "Unassigned",
+          "users": 1,
+          "sessions": 1
         }
       ],
       "sources": [
@@ -159,8 +176,13 @@
         },
         {
           "label": "prep.mlsascp.com",
-          "users": 12,
-          "sessions": 31
+          "users": 14,
+          "sessions": 33
+        },
+        {
+          "label": "Unknown",
+          "users": 1,
+          "sessions": 1
         }
       ],
       "suppressedSourceBuckets": 0
@@ -174,8 +196,13 @@
         },
         {
           "label": "Referral",
-          "users": 14,
-          "sessions": 38
+          "users": 16,
+          "sessions": 40
+        },
+        {
+          "label": "Unassigned",
+          "users": 1,
+          "sessions": 1
         }
       ],
       "sources": [
@@ -186,8 +213,13 @@
         },
         {
           "label": "prep.mlsascp.com",
-          "users": 12,
-          "sessions": 31
+          "users": 14,
+          "sessions": 33
+        },
+        {
+          "label": "Unknown",
+          "users": 1,
+          "sessions": 1
         }
       ],
       "suppressedSourceBuckets": 0
@@ -201,8 +233,13 @@
         },
         {
           "label": "Referral",
-          "users": 14,
-          "sessions": 38
+          "users": 16,
+          "sessions": 40
+        },
+        {
+          "label": "Unassigned",
+          "users": 1,
+          "sessions": 1
         }
       ],
       "sources": [
@@ -213,8 +250,13 @@
         },
         {
           "label": "prep.mlsascp.com",
-          "users": 12,
-          "sessions": 31
+          "users": 14,
+          "sessions": 33
+        },
+        {
+          "label": "Unknown",
+          "users": 1,
+          "sessions": 1
         }
       ],
       "suppressedSourceBuckets": 0
@@ -228,8 +270,13 @@
         },
         {
           "label": "Referral",
-          "users": 14,
-          "sessions": 38
+          "users": 16,
+          "sessions": 40
+        },
+        {
+          "label": "Unassigned",
+          "users": 1,
+          "sessions": 1
         }
       ],
       "sources": [
@@ -240,8 +287,13 @@
         },
         {
           "label": "prep.mlsascp.com",
-          "users": 12,
-          "sessions": 31
+          "users": 14,
+          "sessions": 33
+        },
+        {
+          "label": "Unknown",
+          "users": 1,
+          "sessions": 1
         }
       ],
       "suppressedSourceBuckets": 0
@@ -250,7 +302,7 @@
   "countries": [
     {
       "label": "United States",
-      "users": 33
+      "users": 34
     },
     {
       "label": "Germany",
@@ -262,6 +314,10 @@
     },
     {
       "label": "France",
+      "users": 1
+    },
+    {
+      "label": "Ghana",
       "users": 1
     },
     {
@@ -277,7 +333,7 @@
     "7d": [
       {
         "label": "United States",
-        "users": 33
+        "users": 34
       },
       {
         "label": "Germany",
@@ -289,6 +345,10 @@
       },
       {
         "label": "France",
+        "users": 1
+      },
+      {
+        "label": "Ghana",
         "users": 1
       },
       {
@@ -303,7 +363,7 @@
     "30d": [
       {
         "label": "United States",
-        "users": 33
+        "users": 34
       },
       {
         "label": "Germany",
@@ -315,6 +375,10 @@
       },
       {
         "label": "France",
+        "users": 1
+      },
+      {
+        "label": "Ghana",
         "users": 1
       },
       {
@@ -329,7 +393,7 @@
     "90d": [
       {
         "label": "United States",
-        "users": 33
+        "users": 34
       },
       {
         "label": "Germany",
@@ -341,6 +405,10 @@
       },
       {
         "label": "France",
+        "users": 1
+      },
+      {
+        "label": "Ghana",
         "users": 1
       },
       {
@@ -355,7 +423,7 @@
     "allTime": [
       {
         "label": "United States",
-        "users": 33
+        "users": 34
       },
       {
         "label": "Germany",
@@ -367,6 +435,10 @@
       },
       {
         "label": "France",
+        "users": 1
+      },
+      {
+        "label": "Ghana",
         "users": 1
       },
       {
@@ -393,7 +465,7 @@
     },
     {
       "label": "Kentucky",
-      "users": 6
+      "users": 7
     },
     {
       "label": "Georgia",
@@ -448,7 +520,7 @@
       },
       {
         "label": "Kentucky",
-        "users": 6
+        "users": 7
       },
       {
         "label": "Georgia",
@@ -502,7 +574,7 @@
       },
       {
         "label": "Kentucky",
-        "users": 6
+        "users": 7
       },
       {
         "label": "Georgia",
@@ -556,7 +628,7 @@
       },
       {
         "label": "Kentucky",
-        "users": 6
+        "users": 7
       },
       {
         "label": "Georgia",
@@ -610,7 +682,7 @@
       },
       {
         "label": "Kentucky",
-        "users": 6
+        "users": 7
       },
       {
         "label": "Georgia",
@@ -669,14 +741,14 @@
     {
       "host": "learners.mlsascp.prof",
       "path": "/",
-      "pageViews": 91,
-      "users": 22
+      "pageViews": 93,
+      "users": 24
     },
     {
       "host": "learners.mlsascp.prof",
       "path": "/learner/assessments",
-      "pageViews": 67,
-      "users": 22
+      "pageViews": 69,
+      "users": 24
     },
     {
       "host": "mlsascp.prof",
@@ -687,8 +759,8 @@
     {
       "host": "learners.mlsascp.prof",
       "path": "/learner/adaptive",
-      "pageViews": 39,
-      "users": 12
+      "pageViews": 40,
+      "users": 13
     },
     {
       "host": "educators.mlsascp.prof",
@@ -726,14 +798,14 @@
       {
         "host": "learners.mlsascp.prof",
         "path": "/",
-        "pageViews": 91,
-        "users": 22
+        "pageViews": 93,
+        "users": 24
       },
       {
         "host": "learners.mlsascp.prof",
         "path": "/learner/assessments",
-        "pageViews": 67,
-        "users": 22
+        "pageViews": 69,
+        "users": 24
       },
       {
         "host": "mlsascp.prof",
@@ -744,8 +816,8 @@
       {
         "host": "learners.mlsascp.prof",
         "path": "/learner/adaptive",
-        "pageViews": 39,
-        "users": 12
+        "pageViews": 40,
+        "users": 13
       },
       {
         "host": "educators.mlsascp.prof",
@@ -782,14 +854,14 @@
       {
         "host": "learners.mlsascp.prof",
         "path": "/",
-        "pageViews": 91,
-        "users": 22
+        "pageViews": 93,
+        "users": 24
       },
       {
         "host": "learners.mlsascp.prof",
         "path": "/learner/assessments",
-        "pageViews": 67,
-        "users": 22
+        "pageViews": 69,
+        "users": 24
       },
       {
         "host": "mlsascp.prof",
@@ -800,8 +872,8 @@
       {
         "host": "learners.mlsascp.prof",
         "path": "/learner/adaptive",
-        "pageViews": 39,
-        "users": 12
+        "pageViews": 40,
+        "users": 13
       },
       {
         "host": "educators.mlsascp.prof",
@@ -838,14 +910,14 @@
       {
         "host": "learners.mlsascp.prof",
         "path": "/",
-        "pageViews": 91,
-        "users": 22
+        "pageViews": 93,
+        "users": 24
       },
       {
         "host": "learners.mlsascp.prof",
         "path": "/learner/assessments",
-        "pageViews": 67,
-        "users": 22
+        "pageViews": 69,
+        "users": 24
       },
       {
         "host": "mlsascp.prof",
@@ -856,8 +928,8 @@
       {
         "host": "learners.mlsascp.prof",
         "path": "/learner/adaptive",
-        "pageViews": 39,
-        "users": 12
+        "pageViews": 40,
+        "users": 13
       },
       {
         "host": "educators.mlsascp.prof",
@@ -894,14 +966,14 @@
       {
         "host": "learners.mlsascp.prof",
         "path": "/",
-        "pageViews": 91,
-        "users": 22
+        "pageViews": 93,
+        "users": 24
       },
       {
         "host": "learners.mlsascp.prof",
         "path": "/learner/assessments",
-        "pageViews": 67,
-        "users": 22
+        "pageViews": 69,
+        "users": 24
       },
       {
         "host": "mlsascp.prof",
@@ -912,8 +984,8 @@
       {
         "host": "learners.mlsascp.prof",
         "path": "/learner/adaptive",
-        "pageViews": 39,
-        "users": 12
+        "pageViews": 40,
+        "users": 13
       },
       {
         "host": "educators.mlsascp.prof",
@@ -950,8 +1022,8 @@
   "events": [
     {
       "eventName": "adaptive_exam_start",
-      "count": 34,
-      "users": 12
+      "count": 35,
+      "users": 13
     },
     {
       "eventName": "adaptive_exam_complete",
@@ -968,8 +1040,8 @@
     "7d": [
       {
         "eventName": "adaptive_exam_start",
-        "count": 34,
-        "users": 12
+        "count": 35,
+        "users": 13
       },
       {
         "eventName": "adaptive_exam_complete",
@@ -985,8 +1057,8 @@
     "30d": [
       {
         "eventName": "adaptive_exam_start",
-        "count": 34,
-        "users": 12
+        "count": 35,
+        "users": 13
       },
       {
         "eventName": "adaptive_exam_complete",
@@ -1002,8 +1074,8 @@
     "90d": [
       {
         "eventName": "adaptive_exam_start",
-        "count": 34,
-        "users": 12
+        "count": 35,
+        "users": 13
       },
       {
         "eventName": "adaptive_exam_complete",
@@ -1019,8 +1091,8 @@
     "allTime": [
       {
         "eventName": "adaptive_exam_start",
-        "count": 34,
-        "users": 12
+        "count": 35,
+        "users": 13
       },
       {
         "eventName": "adaptive_exam_complete",
@@ -1035,7 +1107,7 @@
     ]
   },
   "practiceStats": {
-    "generatedAt": "2026-12-30T13:31:16.260Z",
+    "generatedAt": "2026-12-31T14:31:17.069Z",
     "questionsAnswered": 95,
     "questionsAnsweredRanges": {
       "7d": 95,
@@ -1268,7 +1340,7 @@
     "activeCourses": 0,
     "telemetryConfigured": true,
     "quizExports": 0,
-    "telemetrySessions": 8,
-    "telemetryEvents": 103
+    "telemetrySessions": 9,
+    "telemetryEvents": 106
   }
 }
