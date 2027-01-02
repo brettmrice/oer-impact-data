@@ -1,22 +1,26 @@
 scope,label,users
-country,United States,38
+country,United States,42
 country,Germany,2
 country,Egypt,1
 country,France,1
 country,Ghana,1
 country,India,1
+country,Panama,1
 country,Other,1
 us_state,Iowa,13
 us_state,Kentucky,7
 us_state,Georgia,5
+us_state,California,3
 us_state,Illinois,3
 us_state,Virginia,3
-us_state,California,2
 us_state,Missouri,2
+us_state,Connecticut,1
 us_state,Florida,1
 us_state,Maine,1
 us_state,Maryland,1
 us_state,Minnesota,1
 us_state,Tennessee,1
+us_state,Texas,1
 us_state,Vermont,1
+us_state,Wisconsin,1
 us_state,Other,1
